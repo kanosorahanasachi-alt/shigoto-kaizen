@@ -1,0 +1,1757 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>飯山しごと改善室｜長野県飯山市・北信のExcel効率化・生成AI活用相談</title>
+  <meta name="description" content="長野県飯山市・北信の個人商店、小規模事業者、地域団体の書類作成、Excel集計、シフト、売上・在庫管理などをお手伝いします。初回相談無料。訪問・オンライン相談対応。">
+  <meta property="og:title" content="飯山しごと改善室｜これ、もっと簡単にならない？">
+  <meta property="og:description" content="AI・Excel・自動化で、面倒な仕事を少しラクに。飯山・北信の小さな事業者へ。初回相談無料。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="canonical" href="https://kanosorahanasachi-alt.github.io/shigoto-kaizen/">
+  <meta property="og:url" content="https://kanosorahanasachi-alt.github.io/shigoto-kaizen/">
+  <meta property="og:image" content="https://kanosorahanasachi-alt.github.io/shigoto-kaizen/images/0.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2320342d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5f5ec' font-family='sans-serif'%3E改%3C/text%3E%3C/svg%3E">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"飯山しごと改善室","url":"https://kanosorahanasachi-alt.github.io/shigoto-kaizen/","areaServed":["長野県飯山市","長野県北信地域"],"description":"小規模事業者・個人商店・地域団体向けに、Excel集計、シフト作成、生成AIを使った書類作成を支援。訪問・オンライン対応。初回相談無料。"}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #f5f5ec;
+      --bg-forest: #20342d;
+      --bg-forest-light: #253d34;
+      --ink-forest: #20342d;
+      --ink-forest-muted: #43564e;
+      --ink-cream: #f5f5ec;
+      --ink-cream-muted: #d5ddd8;
+      --ink-white: #ffffff;
+      --grey-pill: #efefe7;
+      --line-hero-btn: #bcc5bf;
+      --line-card: #b8c4bc;
+      --line-step: #99a89f;
+      --line-faq: #99a89f;
+      --line-footer: #3c5148;
+      --accent-line-dot: #bac866;
+      --accent-form-dot: #e09164;
+      --portrait-bg: #e6e7df;
+
+      --font-serif: 'Noto Serif JP', serif;
+      --font-sans: 'Noto Sans JP', sans-serif;
+      --col-width: 1120px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-forest);
+      color: var(--ink-forest);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      overflow-x: hidden;
+      background-color: var(--bg-forest);
+      line-height: 1.8;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--col-width);
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    /* Animated underline for header & footer links */
+    .link-underline {
+      position: relative;
+      display: inline-block;
+    }
+
+    .link-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 1px;
+      background-color: currentColor;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .link-underline:hover::after,
+    .link-underline:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    /* ================= HERO & HEADER ================= */
+    .hero-band {
+      background-color: var(--bg-forest);
+      color: var(--ink-cream);
+      padding-top: 20px;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.4;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--ink-cream);
+      white-space: nowrap;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .header-nav a {
+      font-size: 15px;
+      line-height: 1.6;
+      font-weight: 400;
+      color: var(--ink-cream);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 10px 20px;
+      border: 1px solid var(--line-hero-btn);
+      border-radius: 6px;
+      font-size: 15px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink-cream);
+      background-color: transparent;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover,
+    .header-cta:focus-visible {
+      background-color: var(--ink-cream);
+      color: var(--ink-forest);
+      border-color: var(--ink-cream);
+    }
+
+    .hero-content {
+      text-align: center;
+      padding-top: 84px;
+      padding-bottom: 84px;
+    }
+
+    .hero-area-badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border: 1px solid rgba(245, 245, 236, 0.45);
+      border-radius: 999px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink-cream);
+      margin-bottom: 24px;
+    }
+
+    .hero-headline {
+      font-family: var(--font-serif);
+      font-size: 56px;
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink-cream);
+    }
+
+    .hero-line-mask {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 4px;
+    }
+
+    .hero-line-inner {
+      display: block;
+      transform: translateY(105%);
+      animation: uncoverLine 750ms var(--ease-out) forwards;
+    }
+
+    @keyframes uncoverLine {
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    .hero-lead {
+      margin-top: 22px;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.6;
+      font-weight: 400;
+      color: var(--ink-cream);
+      opacity: 0;
+      animation: fadeInSimple 400ms ease 320ms forwards;
+    }
+
+    .hero-subtitle {
+      margin: 16px auto 0;
+      max-width: 680px;
+      font-size: 17px;
+      line-height: 1.8;
+      font-weight: 400;
+      color: var(--ink-cream-muted);
+      opacity: 0;
+      animation: fadeInSimple 400ms ease 440ms forwards;
+    }
+
+    @keyframes fadeInSimple {
+      to {
+        opacity: 1;
+      }
+    }
+
+    .hero-actions {
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      opacity: 0;
+      animation: fadeInSimple 400ms ease 540ms forwards;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      min-width: 240px;
+      padding: 16px 28px;
+      border-radius: 6px;
+      background-color: var(--ink-white);
+      color: var(--ink-forest);
+      font-size: 16px;
+      line-height: 1.4;
+      font-weight: 700;
+      transition: transform 120ms ease, background-color 180ms ease;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background-color: var(--bg-cream);
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      min-width: 240px;
+      padding: 16px 28px;
+      border-radius: 6px;
+      border: 1.5px solid var(--ink-cream);
+      background-color: transparent;
+      color: var(--ink-white);
+      font-size: 16px;
+      line-height: 1.4;
+      font-weight: 700;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-outline:hover,
+    .btn-outline:focus-visible {
+      background-color: var(--ink-cream);
+      color: var(--ink-forest);
+      border-color: var(--ink-cream);
+    }
+
+    .hero-note {
+      margin-top: 16px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--ink-cream-muted);
+      opacity: 0;
+      animation: fadeInSimple 400ms ease 600ms forwards;
+    }
+
+    .hero-pills {
+      margin-top: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      opacity: 0;
+      animation: fadeInSimple 400ms ease 660ms forwards;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 6px;
+      border: 1px solid rgba(245, 245, 236, 0.6);
+      font-size: 14px;
+      line-height: 1.4;
+      font-weight: 400;
+      color: var(--ink-cream);
+    }
+
+    .hero-pill.is-filled {
+      background-color: var(--grey-pill);
+      color: var(--ink-forest);
+      border-color: var(--grey-pill);
+      font-weight: 700;
+    }
+
+    /* ================= FULL-WIDTH LANDSCAPES ================= */
+    .landscape-frame {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background-color: #cbd5db;
+    }
+
+    .hero-landscape {
+      height: 400px;
+    }
+
+    .winter-field {
+      height: 360px;
+    }
+
+    .landscape-img {
+      width: 100%;
+      height: 118%;
+      object-fit: cover;
+      object-position: center;
+      transform: translateY(-9%);
+      will-change: transform;
+    }
+
+    /* ================= SECTION COMMON ================= */
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      line-height: 1.35;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .section-intro {
+      margin-top: 18px;
+      font-size: 17px;
+      line-height: 1.85;
+      font-weight: 400;
+    }
+
+    /* ================= SERVICES / CONCERNS ================= */
+    .concerns-band {
+      background-color: var(--bg-cream);
+      color: var(--ink-forest);
+      padding-top: 96px;
+      padding-bottom: 96px;
+    }
+
+    .concerns-note-banner {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #e9ece2;
+      border-radius: 4px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--ink-forest);
+    }
+
+    .concerns-grid {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .concern-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 28px 24px 26px;
+      border: 1px solid var(--line-card);
+      border-radius: 6px;
+      background: linear-gradient(180deg, #ffffff 0%, #ffffff 65%, #f5f5ec 100%);
+      color: var(--ink-forest);
+      transition: border-color 200ms ease;
+    }
+
+    .concern-card:hover {
+      border-color: var(--ink-forest);
+    }
+
+    .concern-card .concern-icon {
+      width: 44px;
+      height: 44px;
+      margin-bottom: 16px;
+      color: var(--ink-forest);
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .concern-card:hover .concern-icon {
+      transform: translateY(-3px);
+    }
+
+    .concern-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      line-height: 1.45;
+      font-weight: 700;
+      color: var(--ink-forest);
+    }
+
+    .concern-trouble {
+      margin-top: 14px;
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--ink-forest-muted);
+    }
+
+    .concern-example {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid #dde3dd;
+      width: 100%;
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--ink-forest);
+    }
+
+    .concern-example-label {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-forest);
+      background-color: #e9ece2;
+      padding: 2px 8px;
+      border-radius: 3px;
+      margin-bottom: 6px;
+    }
+
+    .concerns-footnote {
+      margin-top: 32px;
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--ink-forest-muted);
+    }
+
+    /* Scroll reveal for concern cards */
+    .js-reveal-ready .concern-card {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .js-reveal-ready .concern-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 550ms var(--ease-out), transform 550ms var(--ease-out), border-color 200ms ease;
+    }
+
+    /* ================= PROCESS ================= */
+    .process-band {
+      background-color: var(--bg-forest);
+      color: var(--ink-cream);
+      padding-top: 96px;
+      padding-bottom: 96px;
+    }
+
+    .process-landscape {
+      height: 340px;
+      width: 100%;
+      border-radius: 4px;
+    }
+
+    .process-header {
+      margin-top: 48px;
+    }
+
+    .process-header .section-intro {
+      color: var(--ink-cream-muted);
+    }
+
+    .process-steps {
+      margin-top: 48px;
+    }
+
+    .process-step {
+      position: relative;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 32px;
+      padding: 28px 0;
+      align-items: baseline;
+    }
+
+    .process-step:last-child {
+      border-bottom: 1px solid var(--line-step);
+    }
+
+    .process-step-rule {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background-color: var(--line-step);
+      transform-origin: left center;
+    }
+
+    .js-reveal-ready .process-step .process-step-rule {
+      transform: scaleX(0);
+    }
+
+    .js-reveal-ready .process-step.is-visible .process-step-rule {
+      transform: scaleX(1);
+      transition: transform 650ms var(--ease-out);
+    }
+
+    .js-reveal-ready .process-step .step-title-wrap,
+    .js-reveal-ready .process-step .step-body {
+      opacity: 0;
+    }
+
+    .js-reveal-ready .process-step.is-visible .step-title-wrap,
+    .js-reveal-ready .process-step.is-visible .step-body {
+      opacity: 1;
+      transition: opacity 450ms ease 120ms;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-cream-muted);
+      margin-bottom: 6px;
+    }
+
+    .step-title {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      line-height: 1.4;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--ink-cream);
+    }
+
+    .step-body {
+      font-size: 17px;
+      line-height: 1.85;
+      font-weight: 400;
+      color: var(--ink-cream);
+    }
+
+    .process-fee-box {
+      margin-top: 40px;
+      padding: 24px 28px;
+      background-color: var(--bg-forest-light);
+      border: 1px solid rgba(245, 245, 236, 0.25);
+      border-radius: 6px;
+      font-size: 16px;
+      line-height: 1.85;
+      color: var(--ink-cream);
+    }
+
+    .process-fee-box strong {
+      font-weight: 700;
+    }
+
+    /* ================= PROFILE ================= */
+    .founder-band {
+      background-color: var(--bg-cream);
+      color: var(--ink-forest);
+      padding-top: 96px;
+      padding-bottom: 96px;
+    }
+
+    .founder-band .section-heading {
+      text-align: center;
+    }
+
+    .founder-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .founder-placeholder {
+      background-color: var(--portrait-bg);
+      border: 1px dashed var(--line-card);
+      border-radius: 6px;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 24px;
+      text-align: center;
+      color: var(--ink-forest-muted);
+    }
+
+    .founder-placeholder svg {
+      width: 56px;
+      height: 56px;
+      opacity: 0.65;
+    }
+
+    .founder-placeholder-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink-forest);
+    }
+
+    .founder-placeholder-note {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--ink-forest-muted);
+    }
+
+    .founder-bio {
+      font-size: 18px;
+      line-height: 2;
+      font-weight: 400;
+      color: var(--ink-forest);
+    }
+
+    .founder-bio p + p {
+      margin-top: 24px;
+    }
+
+    /* ================= FAQ ================= */
+    .faq-band {
+      background-color: var(--bg-forest);
+      color: var(--ink-cream);
+      padding-top: 96px;
+      padding-bottom: 96px;
+    }
+
+    .faq-band .section-heading {
+      text-align: center;
+    }
+
+    .faq-list {
+      margin-top: 48px;
+      max-width: 880px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .faq-item {
+      border-top: 1px solid var(--line-faq);
+    }
+
+    .faq-item:last-child {
+      border-bottom: 1px solid var(--line-faq);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      min-height: 68px;
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      color: var(--ink-cream);
+      font-size: 18px;
+      line-height: 1.6;
+      font-weight: 700;
+    }
+
+    .faq-chevron {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--ink-cream);
+      transition: transform 220ms var(--ease-out);
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 300ms var(--ease-out);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding-bottom: 24px;
+      font-size: 16px;
+      line-height: 1.85;
+      font-weight: 400;
+      color: var(--ink-cream-muted);
+    }
+
+    /* ================= CONTACT ================= */
+    .contact-band {
+      background-color: var(--bg-cream);
+      color: var(--ink-forest);
+      padding-top: 96px;
+      padding-bottom: 96px;
+    }
+
+    .contact-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .contact-header .section-intro {
+      color: var(--ink-forest-muted);
+    }
+
+    .contact-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .contact-card {
+      background-color: var(--bg-forest-light);
+      border-radius: 6px;
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      color: var(--ink-cream);
+    }
+
+    .contact-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink-cream-muted);
+    }
+
+    .contact-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .contact-dot.is-line {
+      background-color: var(--accent-line-dot);
+    }
+
+    .contact-dot.is-form {
+      background-color: var(--accent-form-dot);
+    }
+
+    .contact-title {
+      margin-top: 14px;
+      font-family: var(--font-serif);
+      font-size: 26px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink-cream);
+    }
+
+    .contact-body {
+      margin-top: 14px;
+      font-size: 16px;
+      line-height: 1.8;
+      font-weight: 400;
+      color: var(--ink-cream-muted);
+      flex: 1;
+    }
+
+    .contact-btn-placeholder {
+      margin-top: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 14px 28px;
+      border-radius: 6px;
+      background-color: var(--ink-white);
+      color: var(--ink-forest);
+      font-size: 16px;
+      line-height: 1.4;
+      font-weight: 700;
+      opacity: 0.92;
+      cursor: default;
+    }
+
+    .contact-setup-note {
+      margin-top: 12px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--ink-cream-muted);
+    }
+
+    /* ================= COVERAGE ================= */
+    .coverage-band {
+      background-color: var(--bg-forest);
+      color: var(--ink-cream);
+      padding-top: 84px;
+      padding-bottom: 84px;
+    }
+
+    .coverage-grid {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .coverage-card {
+      background-color: var(--bg-forest-light);
+      border: 1px solid rgba(245, 245, 236, 0.25);
+      border-radius: 6px;
+      padding: 28px;
+    }
+
+    .coverage-card-title {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink-cream);
+    }
+
+    .coverage-card-body {
+      margin-top: 12px;
+      font-size: 16px;
+      line-height: 1.85;
+      color: var(--ink-cream-muted);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background-color: var(--bg-forest);
+      color: var(--ink-cream);
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    .footer-rule {
+      height: 1px;
+      background-color: var(--line-footer);
+      border: none;
+    }
+
+    .footer-inner {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-emblem {
+      width: 30px;
+      height: 30px;
+      color: var(--ink-cream);
+      flex-shrink: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 15px;
+    }
+
+    .footer-copy {
+      margin-top: 24px;
+      font-size: 14px;
+      color: var(--ink-cream-muted);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .header-nav {
+        display: none;
+      }
+
+      .concerns-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .process-step {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .founder-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .founder-placeholder {
+        height: 280px;
+      }
+
+      .contact-grid,
+      .coverage-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .brand-name {
+        font-size: 18px;
+      }
+
+      .header-cta {
+        min-height: 40px;
+        padding: 8px 14px;
+        font-size: 14px;
+      }
+
+      /* Fit headline + supplement + 2 CTA buttons in first mobile screen */
+      .hero-content {
+        padding-top: 32px;
+        padding-bottom: 36px;
+      }
+
+      .hero-area-badge {
+        font-size: 13px;
+        padding: 5px 12px;
+        margin-bottom: 16px;
+      }
+
+      .hero-headline {
+        font-size: 30px;
+        line-height: 1.35;
+      }
+
+      .hero-lead {
+        margin-top: 14px;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+
+      .hero-subtitle {
+        margin-top: 10px;
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .hero-actions {
+        margin-top: 24px;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .btn-primary,
+      .btn-outline {
+        width: 100%;
+        min-height: 52px;
+        padding: 14px 20px;
+      }
+
+      .hero-pills {
+        margin-top: 24px;
+        gap: 8px;
+      }
+
+      .hero-pill {
+        padding: 7px 12px;
+        font-size: 13px;
+      }
+
+      .hero-landscape {
+        height: 240px;
+      }
+
+      .process-landscape {
+        height: 220px;
+      }
+
+      .winter-field {
+        height: 220px;
+      }
+
+      .section-heading {
+        font-size: 26px;
+      }
+
+      .concerns-band,
+      .process-band,
+      .founder-band,
+      .faq-band,
+      .contact-band {
+        padding-top: 68px;
+        padding-bottom: 68px;
+      }
+
+      .concerns-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-trigger {
+        font-size: 16px;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .contact-btn-placeholder {
+        width: 100%;
+      }
+    }
+
+    /* ================= REDUCED MOTION ================= */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .hero-line-inner,
+      .hero-lead,
+      .hero-subtitle,
+      .hero-actions,
+      .hero-note,
+      .hero-pills {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .js-reveal-ready .concern-card,
+      .js-reveal-ready .process-step .process-step-rule,
+      .js-reveal-ready .process-step .step-title-wrap,
+      .js-reveal-ready .process-step .step-body {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .landscape-img {
+        transform: none !important;
+        height: 100%;
+      }
+    }
+    /* 公開準備用の追加スタイル */
+    [hidden] { display: none !important; }
+    .founder-name { font-size: 1.26rem; font-weight: 700; }
+    #form-contact, #line-contact, #privacy { scroll-margin-top: 28px; }
+    .contact-live-btn { display: inline-flex; align-items: center; justify-content: center; background: var(--bg-forest); color: var(--ink-cream); opacity: 1; cursor: pointer; }
+    .contact-live-btn:focus-visible, .privacy-notice summary:focus-visible { outline: 3px solid #8a9b67; outline-offset: 3px; }
+    .form-embed { margin-top: 36px; background: #fff; color: var(--ink-forest); padding: clamp(12px, 3vw, 28px); border-radius: 8px; }
+    .form-embed iframe { display: block; width: 100%; height: 1100px; max-width: 100%; border: 0; margin-top: 12px; }
+    .form-embed a { text-decoration: underline; }
+    .privacy-notice { margin-top: 32px; max-width: 850px; border-top: 1px solid currentColor; padding-top: 12px; font-size: .9rem; }
+    .privacy-notice summary { cursor: pointer; font-weight: 700; }
+    .privacy-notice p { margin-top: 12px; }
+    .landscape-frame { background: #c9d7dc; }
+  
+    /* スマートフォン：320px幅から読みやすい1カラム表示 */
+    @media (max-width: 600px) {
+      html { -webkit-text-size-adjust: 100%; }
+      .container { padding-inline: clamp(16px, 4.6vw, 24px); }
+      .site-header { gap: 8px; }
+      .site-header .brand-name { font-size: clamp(16px, 4.6vw, 20px); }
+      .header-cta { min-height: 44px; padding-inline: 12px; flex-shrink: 0; }
+      .hero-content { padding-top: 30px; padding-bottom: 32px; }
+      .hero-area-badge { max-width: 100%; line-height: 1.6; }
+      .hero-headline { font-size: clamp(24px, 7.2vw, 34px); line-height: 1.5; letter-spacing: .01em; }
+      .hero-line-inner .hero-phrase { display: block; white-space: nowrap; }
+      .hero-lead { font-size: 18px; }
+      .hero-subtitle, .hero-note, .section-intro { font-size: 16px; line-height: 1.75; }
+      .hero-actions { gap: 12px; }
+      .hero-actions a { min-width: 0; min-height: 54px; text-align: center; }
+      .hero-pills { gap: 6px; }
+      .hero-pill { padding: 6px 10px; }
+      .hero-landscape { height: clamp(160px, 52vw, 240px); }
+      .process-landscape, .winter-field { height: clamp(150px, 48vw, 220px); }
+      .concerns-band, .process-band, .founder-band, .faq-band, .contact-band, .coverage-band { padding-block: 48px; }
+      .section-heading { font-size: clamp(24px, 6.5vw, 30px); overflow-wrap: anywhere; }
+      .concerns-grid, .contact-grid, .coverage-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .concern-card, .contact-card, .coverage-card { min-width: 0; padding: 22px 18px; }
+      .concern-trouble, .concern-example, .concerns-footnote { font-size: 16px; }
+      .step-title, .contact-title { font-size: 22px; }
+      .process-fee-box { padding: 18px; }
+      .founder-bio { font-size: 16px; line-height: 1.85; }
+      .faq-trigger { min-height: 56px; padding-block: 16px; gap: 10px; }
+      .faq-chevron { flex-shrink: 0; }
+      .contact-live-btn { padding-inline: 12px; min-height: 54px; text-align: center; }
+      .contact-label { flex-wrap: wrap; }
+      .form-embed { display: none !important; }
+      .privacy-notice { font-size: 15px; }
+      .privacy-notice summary { padding-block: 10px; min-height: 44px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; gap: 18px; }
+      .footer-links { display: grid; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 14px; }
+      .footer-links a { display: flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+      .footer-brand .brand-name { white-space: normal; }
+    }
+    /* Preserve the desktop headline without changing its typography. */
+    @media (min-width: 601px) {
+      .hero-line-inner .hero-phrase { display: inline; }
+    }
+      .founder-photo { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+    .founder-photo img { width: 240px; max-width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; border: 4px solid var(--ink-white); box-shadow: 0 2px 10px rgba(32,52,45,0.15); }
+    .founder-photo figcaption { display: flex; flex-direction: column; gap: 6px; }
+    @media (max-width: 600px) { .founder-photo img { width: 200px; } }
+</style>
+</head>
+<body>
+
+  <!-- HERO & HEADER -->
+  <section class="hero-band">
+    <div class="container">
+      <header class="site-header">
+        <a href="#" class="brand-name">飯山しごと改善室</a>
+        <nav class="header-nav" aria-label="メインナビゲーション">
+          <a href="#services" class="link-underline">できること・相談例</a>
+          <a href="#process" class="link-underline">相談の流れ</a>
+          <a href="#profile" class="link-underline">運営者について</a>
+          <a href="#faq" class="link-underline">よくあるご質問</a>
+        </nav>
+        <a href="#contact" class="header-cta">無料相談へ</a>
+      </header>
+
+      <div class="hero-content">
+        <p class="hero-area-badge">飯山・北信の小さな事業者・個人商店・地域団体向け</p>
+        <h1 class="hero-headline">
+          <span class="hero-line-mask"><span class="hero-line-inner"><span class="hero-phrase">これ、</span><span class="hero-phrase">もっと簡単にならない？</span></span></span>
+        </h1>
+        <p class="hero-lead">AI・Excel・自動化で、面倒な仕事を少しラクに。</p>
+        <p class="hero-subtitle">飯山しごと改善室は、長野県飯山市を拠点に、Excelでの売上集計やシフト作成、生成AIを使った書類づくりをお手伝いします。</p>
+
+        <div class="hero-actions">
+          <a href="#line-contact" class="btn-primary" data-line-link>LINEで無料相談</a>
+          <a href="#form-contact" class="btn-outline">お問い合わせフォーム</a>
+        </div>
+        <p class="hero-note">初回のご相談は無料です。まずはお困りごとをお聞かせください。</p>
+
+        <div class="hero-pills" aria-label="対象となる方">
+          <span class="hero-pill is-filled">小規模事業者</span>
+          <span class="hero-pill">個人商店</span>
+          <span class="hero-pill">地域団体</span>
+          <span class="hero-pill">飯山・北信エリア</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO LANDSCAPE -->
+    <div class="landscape-frame hero-landscape" data-parallax>
+      <img
+        src="images/0.jpg"
+        alt="淡い青空の下に広がる雪をまとった山脈と、手前の山肌と常緑樹"
+        class="landscape-img"
+      >
+    </div>
+  </section>
+
+  <!-- SERVICES / CONSULTATION EXAMPLES -->
+  <section id="services" class="concerns-band">
+    <div class="container">
+      <h2 class="section-heading">こんなお困りごと、ありませんか？</h2>
+      <p class="section-intro">難しい言葉は使わず、日々の仕事で「ちょっと面倒だな」と感じる作業を一緒に整えます。</p>
+      <p class="concerns-note-banner">※下記は相談例です（実際の導入実績ではありません）。</p>
+
+      <div class="concerns-grid">
+        <!-- Card 1 -->
+        <article class="concern-card">
+          <svg class="concern-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="13" y="10" width="28" height="34" rx="2"></rect>
+            <path d="M21 10V7h12v3"></path>
+            <polyline points="20 27 25 32 34 22"></polyline>
+          </svg>
+          <h3 class="concern-title">見積書・請求書・受注書</h3>
+          <p class="concern-trouble">毎回同じ取引先や品名を手入力していて、転記ミスや確認に時間がかかる。</p>
+          <div class="concern-example">
+            <span class="concern-example-label">相談例</span>
+            <p>一度入力した内容から見積書・請求書をまとめて作れるひな形に整える。</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="concern-card">
+          <svg class="concern-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="10" y="12" width="34" height="30" rx="2"></rect>
+            <line x1="10" y1="22" x2="44" y2="22"></line>
+            <line x1="10" y1="32" x2="44" y2="32"></line>
+            <line x1="22" y1="12" x2="22" y2="42"></line>
+            <line x1="33" y1="12" x2="33" y2="42"></line>
+          </svg>
+          <h3 class="concern-title">Excel入力・集計</h3>
+          <p class="concern-trouble">月末の集計や表のコピー＆ペーストに半日かかり、計算式が壊れないか不安。</p>
+          <div class="concern-example">
+            <span class="concern-example-label">相談例</span>
+            <p>日々の入力だけで月ごとの合計が自動で出るように表の仕組みを整理する。</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="concern-card">
+          <svg class="concern-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="10" y="13" width="34" height="30" rx="2"></rect>
+            <line x1="10" y1="21" x2="44" y2="21"></line>
+            <line x1="18" y1="9" x2="18" y2="16"></line>
+            <line x1="36" y1="9" x2="36" y2="16"></line>
+            <polyline points="20 31 25 36 34 27"></polyline>
+          </svg>
+          <h3 class="concern-title">シフト・日報・報告書</h3>
+          <p class="concern-trouble">紙やバラバラのメモで集めており、まとめ直しや共有に手間がかかっている。</p>
+          <div class="concern-example">
+            <span class="concern-example-label">相談例</span>
+            <p>入力しやすい書式に統一し、集計や印刷までスムーズに終わる形にする。</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="concern-card">
+          <svg class="concern-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="12" y="9" width="30" height="36" rx="2"></rect>
+            <line x1="19" y1="36" x2="19" y2="30"></line>
+            <line x1="26" y1="36" x2="26" y2="25"></line>
+            <line x1="33" y1="36" x2="33" y2="20"></line>
+            <polyline points="18 24 25 19 34 15"></polyline>
+          </svg>
+          <h3 class="concern-title">売上・在庫管理</h3>
+          <p class="concern-trouble">何がどれだけ売れているか、在庫がいくつ残っているかパッと分からない。</p>
+          <div class="concern-example">
+            <span class="concern-example-label">相談例</span>
+            <p>毎日の記録から売上や在庫の目安がひと目で分かるシンプルな管理表を作る。</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="concern-card">
+          <svg class="concern-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 24h7l14-8v22l-14-8h-7a3 3 0 0 1-3-3v0a3 3 0 0 1 3-3z"></path>
+            <path d="M16 30l2 9h4l-1-9"></path>
+            <line x1="39" y1="21" x2="45" y2="18"></line>
+            <line x1="40" y1="27" x2="46" y2="27"></line>
+            <line x1="39" y1="33" x2="45" y2="36"></line>
+          </svg>
+          <h3 class="concern-title">チラシ・SNS・求人の文章</h3>
+          <p class="concern-trouble">お知らせや求人を出したいが、何を書けばいいか迷って手が止まってしまう。</p>
+          <div class="concern-example">
+            <span class="concern-example-label">相談例</span>
+            <p>伝えたいことを箇条書きで話し、AIも活用しながら読みやすい下書きを整える。</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="concern-card">
+          <svg class="concern-icon" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 34h22l-2-5v-7a9 9 0 0 0-18 0v7l-2 5z"></path>
+            <path d="M24 38a3 3 0 0 0 6 0"></path>
+            <line x1="27" y1="9" x2="27" y2="12"></line>
+            <line x1="12" y1="16" x2="15" y2="18"></line>
+            <line x1="42" y1="16" x2="39" y2="18"></line>
+          </svg>
+          <h3 class="concern-title">地区のお知らせや資料作成</h3>
+          <p class="concern-trouble">地区の役員が回ってきて、回覧板の案内や総会資料づくりに困っている。</p>
+          <div class="concern-example">
+            <span class="concern-example-label">相談例</span>
+            <p>毎年使い回せる案内文や名簿・会計表のひな形を整えて引き継ぎやすくする。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="concerns-footnote">「これって相談していいのかな？」という小さなことでも大丈夫です。今のやり方を無理に変えず、できるところから一緒に考えます。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process-band">
+    <div class="container">
+      <div class="landscape-frame process-landscape" data-parallax>
+        <img
+          src="images/1.jpg"
+          alt="澄んだ空の下、深い青い影を落とす雪の稜線と針葉樹林"
+          class="landscape-img"
+        >
+      </div>
+
+      <div class="process-header">
+        <h2 class="section-heading">ご相談の流れ</h2>
+        <p class="section-intro">まずは「ちょっと聞いてみよう」から。ご納得いただいてから進めますのでご安心ください。</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <span class="process-step-rule" aria-hidden="true"></span>
+          <div class="step-title-wrap">
+            <span class="step-num">手順 1</span>
+            <h3 class="step-title">困りごとを聞く</h3>
+          </div>
+          <p class="step-body">普段の仕事で手間がかかっていることや、「こうなったら助かる」というお話をそのままお聞かせください。</p>
+        </div>
+
+        <div class="process-step">
+          <span class="process-step-rule" aria-hidden="true"></span>
+          <div class="step-title-wrap">
+            <span class="step-num">手順 2</span>
+            <h3 class="step-title">仕事の流れを整理する</h3>
+          </div>
+          <p class="step-body">今お使いの書類やExcelなどを見せていただき、どこを少し変えるとラクになりそうか一緒に整理します。</p>
+        </div>
+
+        <div class="process-step">
+          <span class="process-step-rule" aria-hidden="true"></span>
+          <div class="step-title-wrap">
+            <span class="step-num">手順 3</span>
+            <h3 class="step-title">改善方法と見積もりを提案する</h3>
+          </div>
+          <p class="step-body">無理のない改善方法と、ご相談内容に応じた費用のお見積もりをご提案します。</p>
+        </div>
+
+        <div class="process-step">
+          <span class="process-step-rule" aria-hidden="true"></span>
+          <div class="step-title-wrap">
+            <span class="step-num">手順 4</span>
+            <h3 class="step-title">納得いただけたら進める</h3>
+          </div>
+          <p class="step-body">内容と費用にご納得いただけた場合のみ進めます。ご提案を聞いて見送っていただいても構いません。</p>
+        </div>
+      </div>
+
+      <div class="process-fee-box">
+        <p><strong>初回相談は無料です。</strong>費用はご相談内容に応じてご提案します。勝手に作業を進めたり、無理におすすめしたりすることはありません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="profile" class="founder-band">
+    <div class="container">
+      <h2 class="section-heading">飯山しごと改善室について</h2>
+
+      <div class="founder-grid">
+        <figure class="founder-photo"><img src="images/profile.jpg" alt="飯山しごと改善室 運営者 冨田一也の写真" width="240" height="240" loading="lazy"><figcaption><span class="founder-placeholder-title">飯山しごと改善室</span><span class="founder-placeholder-note">飯山市・北信全域へ訪問<br>オンライン相談にも対応</span></figcaption></figure>
+        <div class="founder-bio">
+          <p class="founder-name">運営者　冨田 一也</p>
+          <p>小売、物流、イベント設営、電気工事など、さまざまな現場で働いてきました。</p>
+          <p>飯山で暮らし、さまざまな現場で働いてきた経験を活かし、地域のお店や事業所の面倒な仕事を少しでもラクにしたいと考えています。</p>
+          <p>主役はお店の方。私は裏方として、お店の方が本来の仕事に集中できるようお手伝いします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq-band">
+    <div class="container">
+      <h2 class="section-heading">よくあるご質問</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>本当に無料で相談できますか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">はい、初回のご相談は無料です。まずはお困りごとをお聞きし、改善方法と費用のお見積もりをご提案します。内容にご納得いただけた場合のみ進めます。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>紙の日報から月末の売上を集計しています。どこから見直せますか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">まず、日報のどの数字を、どの表に書き写しているかを一緒に確認します。例えば、日付と売上を一度入力すれば、月ごとの合計が出るExcel表を作れます。紙の日報を残したい場合もご相談ください。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>地区の役員になりました。去年の回覧文を今年用に直せますか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">はい。昨年の案内をもとに、日付・場所・当番などの変更点を整理し、生成AIで文案を作る方法もお伝えします。初回は「回覧文を作りたい」の一言で十分です。名簿や連絡先は送らないでください。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>パソコンやAIに詳しくなくても大丈夫ですか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">大丈夫です。専門用語は使わず、普段お使いの書類やパソコンの画面を見ながら分かりやすくお話しします。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>料金はどのくらいかかりますか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">ご相談の内容や作業の範囲によって異なるため、一律の料金ではなく、お話を伺ったうえでお見積もりをご提案します。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>どこまで来てもらえますか？オンラインでも相談できますか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">飯山市内および北信全域への訪問に対応しています。また、オンラインでのご相談も承っています。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>小さなお店や地区の役員の仕事でも相談していいですか？</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">もちろんです。個人商店や小規模な事業所、地区のお知らせ・資料づくりなど、規模を問わずご相談いただけます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINTER FIELD -->
+  <div class="landscape-frame winter-field">
+    <img
+      src="images/3.jpg"
+      alt="静かな雪原と遠くの松林、霞んだ冬の空"
+      class="landscape-img"
+    >
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-band">
+    <div class="container">
+      <div class="contact-header">
+        <h2 class="section-heading">まずは、お気軽にご相談ください</h2>
+        <p class="section-intro">「何から話せばいいか分からない」という状態でも大丈夫です。初回相談は無料です。</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card" id="line-contact">
+          <span class="contact-label">
+            <span class="contact-dot is-line" aria-hidden="true"></span>
+            普段お使いのLINEから
+          </span>
+          <h3 class="contact-title">LINEで無料相談</h3>
+          <p class="contact-body">スマホから普段のメッセージ感覚でお問い合わせいただけます。「ちょっと聞いてみたい」というご相談にも便利です。</p>
+          <a class="contact-btn-placeholder contact-live-btn" data-line-link href="#line-contact" hidden>LINEで無料相談</a>
+          <p class="contact-setup-note" data-line-pending>LINEの相談窓口は準備中です。</p>
+        </div>
+
+        <div class="contact-card" id="form-contact">
+          <span class="contact-label">
+            <span class="contact-dot is-form" aria-hidden="true"></span>
+            パソコン・スマホから入力
+          </span>
+          <h3 class="contact-title">お問い合わせフォーム</h3>
+          <p class="contact-body">LINEをお使いでない方や、相談内容を落ち着いて入力したい方はこちらからご連絡いただけます。</p>
+          <a class="contact-btn-placeholder contact-live-btn" data-form-link href="#form-contact" hidden>フォームを別画面で開く</a>
+          <p class="contact-setup-note" data-form-pending>お問い合わせフォームは準備中です。</p>
+        </div>
+      </div>
+      <div class="form-embed" id="embedded-contact" hidden>
+        <h3 class="contact-title">お問い合わせフォーム</h3>
+        <p>個人情報の取り扱いを確認のうえ、入力してください。</p>
+        <iframe title="飯山しごと改善室へのお問い合わせ" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p>表示されない場合は <a data-form-link href="#form-contact" hidden>フォームを別画面で開く</a> をお試しください。</p>
+      </div>
+      <details class="privacy-notice" id="privacy">
+        <summary>お問い合わせ時の個人情報の取り扱い</summary>
+        <p>お問い合わせの際にお預かりするお名前、連絡先、相談内容は、お問い合わせへの回答、日程調整、お見積もりのご案内に使用する方針です。相談に不要な個人情報や機密情報の入力はお控えください。</p>
+        <p>LINEやGoogleフォームを利用する場合は、各サービスの取り扱いもご確認ください。お問い合わせに関する個人情報の確認・訂正・削除等のご相談は、飯山しごと改善室のお問い合わせフォームからご連絡ください。</p>
+        <!-- 運営者確認事項： 取得項目、保存期間、管理方法、第三者提供、正式連絡先は公開前に運営者が確認・確定します。 -->
+      </details>
+    </div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section id="coverage" class="coverage-band">
+    <div class="container">
+      <h2 class="section-heading">対応範囲</h2>
+      <p class="section-intro" style="color: var(--ink-cream-muted);">ご都合に合わせて、訪問またはオンラインでお話を伺います。</p>
+
+      <div class="coverage-grid">
+        <div class="coverage-card">
+          <h3 class="coverage-card-title">飯山市内・北信全域への訪問</h3>
+          <p class="coverage-card-body">お店や事業所へ直接お伺いし、普段お使いの書類やパソコンを見ながらご相談いただけます。</p>
+        </div>
+
+        <div class="coverage-card">
+          <h3 class="coverage-card-title">オンライン相談</h3>
+          <p class="coverage-card-body">画面を共有しながらのご相談にも対応しています。移動の手間なく気軽にお話しいただけます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <hr class="footer-rule">
+
+      <div class="footer-inner">
+        <a href="#" class="footer-brand">
+          <svg class="footer-emblem" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 15L17 5l12 10"></path>
+            <path d="M8 13v13h18V13"></path>
+            <polyline points="13 19 16 22 22 16"></polyline>
+          </svg>
+          <span class="brand-name">飯山しごと改善室</span>
+        </a>
+
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="#services" class="link-underline">できること・相談例</a>
+          <a href="#process" class="link-underline">相談の流れ</a>
+          <a href="#profile" class="link-underline">運営者について</a>
+          <a href="#faq" class="link-underline">よくあるご質問</a>
+          <a href="#contact" class="link-underline">無料相談</a>
+          <a href="#privacy" class="link-underline">個人情報の取り扱い</a>
+        </nav>
+      </div>
+
+      <p class="footer-copy">&copy; 飯山しごと改善室</p>
+    </div>
+  </footer>
+
+  <script>
+    // 正式URLを取得したらここに設定。空欄ではリンク・埋め込みを有効化しない。
+    // Googleフォーム: formUrl は回答者用URL、formEmbedUrl は「埋め込む」から取得したURL。
+    const SITE_CONFIG = {
+      lineUrl: "https://lin.ee/oVCxnf4",
+      formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdJMtynqK2EBkypop67dQ1qS1pNOhvfOcLhI5FV0XJMo7UVrg/viewform?usp=header",
+      formEmbedUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdJMtynqK2EBkypop67dQ1qS1pNOhvfOcLhI5FV0XJMo7UVrg/viewform?embedded=true"
+    };
+    (function configureContact() {
+      function validHttps(value, allowed) {
+        try { const u = new URL(value); return u.protocol === 'https:' && allowed.includes(u.hostname) ? u.href : ''; }
+        catch (_) { return ''; }
+      }
+      const line = validHttps(SITE_CONFIG.lineUrl, ['lin.ee', 'line.me', 'www.line.me']);
+      const form = validHttps(SITE_CONFIG.formUrl, ['docs.google.com','forms.gle']);
+      const embed = validHttps(SITE_CONFIG.formEmbedUrl, ['docs.google.com']);
+      if (line) {
+        document.querySelectorAll('[data-line-link]').forEach(a => { a.href=line; a.hidden=false; });
+        document.querySelector('[data-line-pending]').hidden=true;
+      }
+      if (form) {
+        document.querySelectorAll('[data-form-link]').forEach(a => { a.href=form; a.hidden=false; });
+        document.querySelector('[data-form-pending]').hidden=true;
+      }
+      if (form && embed) {
+        const u = new URL(embed);
+        if (u.pathname.includes('/forms/') && u.searchParams.get('embedded') === 'true') {
+          const frame = document.querySelector('#embedded-contact iframe');
+          // スマホでは外部フォームへのボタンを使い、二重スクロールを避ける。
+          const embeddedContact = document.querySelector('#embedded-contact');
+          const mobile = window.matchMedia('(max-width: 600px)');
+          function syncEmbeddedForm() {
+            embeddedContact.hidden = mobile.matches;
+            // 一度読み込んだフォームは画面回転時も入力内容を失わないよう保持。
+            if (!mobile.matches && !frame.getAttribute('src')) frame.src = embed;
+          }
+          syncEmbeddedForm();
+          if (mobile.addEventListener) mobile.addEventListener('change', syncEmbeddedForm);
+          else if (mobile.addListener) mobile.addListener(syncEmbeddedForm);
+        }
+      }
+      const footerPrivacy=document.querySelector('.footer-links a[href="#privacy"]');
+      if (footerPrivacy) footerPrivacy.addEventListener('click', () => { document.getElementById('privacy').open=true; });
+      // 風景素材の参照先が無効でも壊れた画像を表示しない。
+      document.querySelectorAll('img.landscape-img').forEach(img => {
+        const fallback=()=>{img.hidden=true;};
+        img.addEventListener('error', fallback, {once:true});
+        if (img.complete && img.naturalWidth===0) fallback();
+      });
+    })();
+    (function () {
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // FAQ accordion
+      document.querySelectorAll('.faq-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const item = btn.closest('.faq-item');
+          const isOpen = item.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+
+      if (reducedMotion) return;
+
+      // Scroll-triggered reveals
+      try {
+        document.documentElement.classList.add('js-reveal-ready');
+
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            const target = entry.target;
+
+            if (target.classList.contains('concerns-grid')) {
+              const cards = target.querySelectorAll('.concern-card');
+              cards.forEach(function (card, idx) {
+                setTimeout(function () {
+                  card.classList.add('is-visible');
+                }, idx * 70);
+              });
+              obs.unobserve(target);
+              return;
+            }
+
+            target.classList.add('is-visible');
+            obs.unobserve(target);
+          });
+        }, { threshold: 0.12 });
+
+        const concernsGrid = document.querySelector('.concerns-grid');
+        if (concernsGrid) observer.observe(concernsGrid);
+
+        document.querySelectorAll('.process-step').forEach(function (step) {
+          observer.observe(step);
+        });
+      } catch (e) {
+        document.documentElement.classList.remove('js-reveal-ready');
+      }
+
+      // Subtle parallax on landscapes
+      try {
+        const parallaxFrames = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+        if (parallaxFrames.length > 0) {
+          let ticking = false;
+
+          function updateParallax() {
+            const vh = window.innerHeight;
+            parallaxFrames.forEach(function (frame) {
+              const rect = frame.getBoundingClientRect();
+              if (rect.bottom < 0 || rect.top > vh) return;
+              const img = frame.querySelector('.landscape-img');
+              if (!img) return;
+              const centerOffset = (rect.top + rect.height / 2) - vh / 2;
+              const shift = centerOffset * -0.12;
+              img.style.transform = 'translate3d(0, calc(-9% + ' + shift.toFixed(1) + 'px), 0)';
+            });
+            ticking = false;
+          }
+
+          window.addEventListener('scroll', function () {
+            if (!ticking) {
+              window.requestAnimationFrame(updateParallax);
+              ticking = true;
+            }
+          }, { passive: true });
+
+          updateParallax();
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
